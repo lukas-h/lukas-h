@@ -1,4 +1,4 @@
-Founder – [LinkedIn](https://www.linkedin.com/in/lukas-himsel-lucrid)
+Co-Founder @ [Tarka](https://tarkahq.com)
 
 interests:
 - data engineering
